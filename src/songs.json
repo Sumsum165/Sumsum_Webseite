@@ -1,5 +1,21 @@
 [
   {
+    "id": "track-verlorene-kinder",
+    "title": "Verlorene Kinder",
+    "description": "",
+    "category": "Sozialkritische Themen",
+    "language": "de",
+    "versions": [
+      {
+        "label": "Original",
+        "audio": "/music/SaSum-verlorene-kinder.mp3",
+        "duration": 245,
+        "cover": "/covers/SaSum-verlorene-kinder.jpg"
+      }
+    ],
+    "newAddition": true
+  },
+  {
     "id": "track-was-ist-mit-euch-los",
     "title": "Was ist mit euch los",
     "description": "",
