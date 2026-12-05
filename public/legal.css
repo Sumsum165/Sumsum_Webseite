@@ -1,0 +1,50 @@
+.legal-footer {
+  padding: 1rem;
+  color: #a3ead6;
+  background: #0b100f;
+  border-top: 1px solid #30453f;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+.legal-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .25rem 1.5rem;
+}
+
+.legal-footer a {
+  padding: .5rem .25rem;
+  color: inherit;
+  text-underline-offset: .2em;
+}
+
+.legal-page {
+  margin: 0;
+  background: #0b100f;
+  color: #f1f5f2;
+  font: 1rem/1.65 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.legal-page main {
+  max-width: 45rem;
+  margin: 2rem auto 3rem;
+  padding: 0 1.25rem;
+}
+
+.legal-page h1 {
+  font-size: clamp(1.6rem, 5vw, 2.3rem);
+  line-height: 1.2;
+}
+
+.legal-page h2 {
+  margin-top: 1.75rem;
+  font-size: 1.2rem;
+}
+
+.legal-page a { color: #a3ead6; }
+.legal-page :focus-visible, .legal-footer :focus-visible {
+  outline: 2px solid #a3ead6;
+  outline-offset: 3px;
+}
